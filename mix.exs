@@ -4,9 +4,9 @@ defmodule RelationsMemory.MixProject do
   def project do
     [
       app: :lemieux_relations_memory,
-      version: "0.1.0",
+      version: "0.2.0",
       elixir: "~> 1.20",
-      description: "Authorized project memory for Lemieux with source-backed Relations recall",
+      description: "Keyed storage and authorized relationship candidates for Lemieux",
       package: [
         licenses: ["Apache-2.0"],
         links: %{"GitHub" => "https://github.com/houllette/lemieux_relations_memory"},
@@ -28,7 +28,7 @@ defmodule RelationsMemory.MixProject do
         {:lemieux, path: path}
 
       _ ->
-        {:lemieux, github: "houllette/lemieux", ref: "8ec304f9fb77a15f38196ccab044768e859d05d2"}
+        {:lemieux, github: "houllette/lemieux", ref: "686fc42040a6cd3dd0b11dee683926baf1cdbaff"}
     end
   end
 end
